@@ -204,10 +204,11 @@ flowchart LR
 ## 6. Project Structure
 
 ```text
+LICENSE
+README.md
 rate-limiter/
 ├── .gitignore
 ├── pom.xml
-├── README.md
 └── src/
     ├── main/
     │   └── java/
